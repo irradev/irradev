@@ -48,9 +48,6 @@ src="https://img.shields.io/twitter/follow/irradev?logo=twitter&style=for-the-ba
   </a>
 </div>
 
-<br />
-
-<div width="100%" align="center"><a href="https://github.com/irradev/lpb-react-memory-match" ><img  src="https://github-readme-stats.vercel.app/api/pin/?username=irradev&repo=lpb-react-memory-match&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/irradev/prutec-chat-forms" ><img src="https://github-readme-stats.vercel.app/api/pin/?username=irradev&repo=prutec-chat-forms&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div>
 
 <br /><br />
 

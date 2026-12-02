@@ -1,63 +1,56 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Israel Vázquez
-======================================================================================================================================
+# Hi! 👋 I'm Irra
 
-Frontend Engineer
------------------
+### Independent Developer · Problem Solver · Technology Enthusiast
 
-I’m a Frontend Engineer focused on building clear, maintainable, and scalable user interfaces.  
-This GitHub profile works as a **personal lab** where I document professional practices, technical challenges, and real-world projects.
+I enjoy exploring how things work, understanding complex systems, and figuring out how to make them better.
 
-My work emphasizes clean code, architecture, testing, and thoughtful UI/UX decisions.  
-Most repositories here come from technical assessments, guided practice, or paid projects, used intentionally to explore better frontend structures and workflows.
+This GitHub profile is my personal lab — a place to experiment, investigate technical challenges, build projects, and document what I learn along the way.
 
-* 🌍  Based in México (open to remote roles: LATAM / Europe)  
-* ✉️  Contact: [israeldevcorel@gmail.com](mailto:israeldevcorel@gmail.com)  
-* 🧠  Focused on learning Dart, clean architectures, and design patterns  
-* 🧪  Strong interest in testing, technical challenges, and code quality  
-* 🎨  UI/UX–driven development, even when design is not the primary requirement  
-* 🤝  Open to collaborating on frontend-focused web applications  
+My background is in frontend development and software QA, but my curiosity goes far beyond the browser. I'm interested in software engineering, debugging, system architecture, infrastructure, DevOps, 3D graphics, visual effects, and low-level programming.
 
-I value clarity over complexity and prefer small, well-structured solutions over fragile abstractions.
+I particularly enjoy the process of taking something that doesn't work as expected, understanding why, and finding a better solution.
 
-<a href="https://www.github.com/irradev" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/irradev?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a><a href="https://www.x.com/irradev" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitter/follow/irradev?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917"
-/></a>
+- 🔭 Exploring software development, web technologies, and system design.
+- 🧪 Interested in debugging, testing, optimization, and software quality.
+- 🎨 Exploring 3D graphics, real-time rendering, and visual effects.
+- ⚙️ Curious about infrastructure, DevOps, plugins, and low-level programming.
+- 🧠 Always experimenting, learning, and breaking things to understand them.
 
-### Skills
+I value curiosity over trends, clarity over complexity, and understanding over simply making things work.
 
-- Core: JavaScript, TypeScript, Vue, React, Next, Tailwind
-- Architecture & State: Pinia, Zustand, TanStack Query, Riverpod
-- Testing: Vitest, Vue Test Utils
-- Tooling: Vite, Git, Docker (nivel tooling)
-- Backend: Node.js (learning / basic usage)
+### Skills & Technologies
 
-### Socials
+**Frontend**
+- JavaScript, TypeScript
+- React, Next.js, Vue.js
+- HTML, CSS, Tailwind CSS
+- Astro
 
-<p align="left"> <a href="https://www.dev.to/irradev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/irradev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a style="visibility:hidden;" href="http://www.instagram.com/irradev_" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/irradev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/irradev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a> <a style="visibility:hidden;" href="https://www.threads.net/@irradev_" target="_blank" rel="noreferrer"> <picture > <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" width="32" height="32" /> </picture> </a> <a href="https://www.twitch.tv/irradev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitch-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitch.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitch.svg" width="32" height="32" /> </picture> </a></p>
+**Testing & Quality**
+- Manual QA
+- Functional testing
+- UI testing
+- Debugging and troubleshooting
 
+**Backend & Infrastructure**
+- Node.js
+- PHP
+- Docker
+- PostgreSQL
+- Git
 
-<b>Top Repositories</b>
+**Exploring**
+- Unreal Engine
+- 3D Graphics & VFX
+- C / C++
+- Rust
+- GPU Programming
+- DevOps & Systems Engineering
 
-<div width="100%" align="center">
-  <a href="https://github.com/irradev/lpb-react-irradev-portfolio" >
-    <img  src="https://github-readme-stats.vercel.app/api/pin/?username=irradev&repo=lpb-react-irradev-portfolio&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-  <a href="https://github.com/irradev/propuestas-open-bootcamp-ui-modal-hoja-de-ruta" >
-    <img  src="https://github-readme-stats.vercel.app/api/pin/?username=irradev&repo=propuestas-open-bootcamp-ui-modal-hoja-de-ruta&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-</div>
+### Contact
 
+For professional inquiries and collaborations:
 
-<br /><br />
+✉️ [hola@irra.dev](mailto:hola@irra.dev)
 
-### Support Me
-
-<div>
-  
-  
-<a href="https://www.buymeacoffee.com/irradev"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a></li>
-  
-
-  
-</div>
+🌐 [irra.dev](https://irra.dev)

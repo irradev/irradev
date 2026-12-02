@@ -1,4 +1,4 @@
-# Hi! 👋 I'm Irra
+# Hi! 👋 I'm irra
 
 ### Independent Developer · Problem Solver · Technology Enthusiast
 
